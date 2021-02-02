@@ -20,8 +20,6 @@
 
 **[Moving to .NET 3.5?](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Moving-to-.NET-3.5%3F)**
 
-**[Anybody working on this?](/L2N6H5B3/SoftSled/wiki/)**
-
 **[Anybody working on this?](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Anybody-working-on-this%3F)**
 
 **[Interesting... XboxMCX-V.XEX](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Interesting...-XboxMCX-V.XEX)**
