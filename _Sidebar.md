@@ -22,13 +22,23 @@
 
 **[Development Info](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Development-Info)**
 
-**[](/L2N6H5B3/SoftSled/wiki/)**
+**[Powerpoint Presentations](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Powerpoint-Presentations)**
 
-**[](/L2N6H5B3/SoftSled/wiki/)**
+**[Moving to .NET 3.5?](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Moving-to-.NET-3.5%3F)**
 
-**[](/L2N6H5B3/SoftSled/wiki/)**
+**[Anybody working on this?](/L2N6H5B3/SoftSled/wiki/)**
 
-**[](/L2N6H5B3/SoftSled/wiki/)**
+**[Anybody working on this?](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Anybody-working-on-this%3F)**
 
-**[](/L2N6H5B3/SoftSled/wiki/)**
+**[Interesting... XboxMCX-V.XEX](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Interesting...-XboxMCX-V.XEX)**
+
+**[Encryption Decryption](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Encryption-Decryption)**
+
+**[New Certificate for SoftSled](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-New-Certificate-for-SoftSled)**
+
+**[WIN32 and .NET API for the project](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-WIN32-and-.NET-API-for-the-project)**
+
+**[Linksys MCX Information](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Linksys-MCX-Information)**
+
+**[Initial host certificate and encryption](/L2N6H5B3/SoftSled/wiki/Discussion-%7C-Initial-host-certificate-and-encryption)**
 
